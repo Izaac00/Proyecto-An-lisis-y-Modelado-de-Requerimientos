@@ -1,0 +1,523 @@
+.hotel,
+.panelHotel {
+  --linea: 1px solid var(--bd);
+}
+.hotel .pestanas {
+  display: flex;
+  gap: 6px 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  border-bottom: var(--linea);
+}
+.hotel .pestanas button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  color: var(--mu);
+  background: none;
+  padding: 8px 3px 11px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+}
+.hotel .pestanas button:hover,
+.hotel .pestanas [aria-pressed="true"] {
+  color: var(--go);
+  border-bottom-color: var(--go);
+}
+.hotel .pestanas [aria-pressed="true"],
+.hotel .subnav [aria-pressed="true"] {
+  font-weight: 700;
+}
+.hotel .card {
+  padding: 20px;
+}
+.hotel .fila,
+.panelHotel .fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.hotel .encabezado,
+.panelHotel .encabezado {
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+.hotel h2,
+.panelHotel h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+.hotel h2 small {
+  font:
+    normal 14px Arial,
+    sans-serif;
+  color: var(--mu);
+}
+.hotel .filtros {
+  margin-bottom: 14px;
+}
+.hotel .buscar {
+  position: relative;
+  flex: 1;
+  min-width: min(225px, 100%);
+  max-width: 430px;
+}
+.hotel .buscar svg {
+  position: absolute;
+  top: 11px;
+  left: 12px;
+}
+.hotel .buscar input {
+  padding-left: 37px;
+}
+.hotel .filtros input,
+.hotel .filtros select {
+  height: 39px;
+  font-size: 14px;
+  max-width: 100%;
+}
+.hotel .filtros input::placeholder {
+  color: var(--mu);
+}
+.hotel td {
+  padding: 13px 8px;
+}
+.hotel td:first-child {
+  color: var(--go);
+  white-space: nowrap;
+}
+.hotel tr:hover td {
+  background: rgba(190, 156, 80, 0.045);
+}
+.hotel .detalle,
+.panelHotel .detalle {
+  display: block;
+  font-size: 12px;
+  color: var(--mu);
+  margin-top: 2px;
+}
+.hotel .acciones {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.hotel .acciones .btn {
+  font-size: 11px;
+  padding: 5px 8px;
+}
+.hotel .acciones .cancelar {
+  border-color: var(--er-borde);
+  color: var(--er);
+}
+.hotel .acciones .cancelar:hover {
+  background: var(--er-fondo);
+  color: var(--er);
+}
+.hotel .vacio {
+  padding: 24px 0;
+  text-align: center;
+  color: var(--mu);
+  border-top: var(--linea);
+}
+.hotel .msg {
+  margin: 0 0 14px;
+}
+.hotel .note {
+  margin-top: 14px;
+}
+.panelHotel {
+  background: var(--sf);
+  border: 1px solid var(--go);
+  color: var(--tx);
+  width: min(580px, 94vw);
+  max-height: 90dvh;
+  padding: 23px;
+  border-radius: 6px;
+  overflow: auto;
+}
+.panelHotel::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+.panelHotel .cerrar {
+  font-size: 24px;
+  border: 0;
+  background: none;
+  color: var(--mu);
+  cursor: pointer;
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: 4px;
+}
+.panelHotel .cerrar:hover {
+  background: var(--sf2);
+  color: var(--tx);
+}
+.panelHotel .pie {
+  justify-content: flex-end;
+  padding-top: 16px;
+  border-top: var(--linea);
+  margin-top: 20px;
+}
+.panelHotel .pie .sm {
+  padding: 8px 14px;
+}
+.panelHotel .campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 15px;
+}
+.panelHotel .ancho {
+  grid-column: 1/-1;
+}
+.panelHotel input,
+.panelHotel select {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  font-size: 14px;
+}
+.panelHotel fieldset {
+  border: var(--linea);
+  padding: 12px;
+  margin: 14px 0;
+  min-width: 0;
+}
+.panelHotel legend {
+  color: var(--go);
+  font-size: 14px;
+  padding: 0 5px;
+}
+.panelHotel .opcion {
+  flex-direction: row;
+  align-items: center;
+  color: var(--tx);
+  gap: 8px;
+  padding: 5px 0;
+  cursor: pointer;
+  text-transform: none;
+}
+.panelHotel input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--go);
+}
+.hotel .detalle.turnoSpa {
+  color: var(--go);
+  white-space: nowrap;
+}
+.panelHotel .turnoSpa {
+  color: var(--ok);
+}
+.panelHotel .leyendaSpa {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin: 8px 0 10px;
+  font-size: 12px;
+}
+.panelHotel .leyendaSpa span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.panelHotel .leyendaSpa span::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--go);
+  border-radius: 2px;
+}
+.panelHotel .horas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 6px;
+}
+.panelHotel .horas > * {
+  padding: 6px 2px;
+  font:
+    600 12px/1.5 Arial,
+    sans-serif;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: center;
+  border: 1px solid var(--go);
+}
+.panelHotel .horas button.bloqueado,
+.panelHotel .leyendaSpa .sinCupo::before {
+  color: var(--er);
+  background: var(--er-fondo);
+  border-color: var(--er-borde);
+  opacity: 1;
+  text-decoration: line-through;
+}
+.panelHotel .horas button.insuficiente,
+.panelHotel .leyendaSpa .insuficiente::before {
+  color: var(--mu);
+  background: var(--sf2);
+  border-color: var(--mu);
+  border-style: dashed;
+  opacity: 1;
+}
+.panelHotel .horas .tramoSpa,
+.panelHotel .leyendaSpa .tramoSpa::before {
+  background: rgba(111, 207, 116, 0.17);
+  border-color: var(--ok);
+  color: var(--ok);
+}
+.panelHotel .horas button:enabled:hover {
+  background: var(--ac);
+  border-color: var(--ac);
+  color: var(--bg);
+}
+.panelHotel .horas button[aria-pressed="true"]:enabled,
+.panelHotel .leyendaSpa .inicioSpa::before {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: var(--bg);
+}
+.panelHotel .resumen {
+  border-left: 3px solid var(--go);
+  padding: 8px 12px;
+  margin: 12px 0;
+  font-size: 14px;
+  background: var(--bg);
+}
+.hotel .fecha {
+  white-space: nowrap;
+}
+.hotel .bajo {
+  color: var(--er);
+}
+.hotel .enlace {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: var(--go);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .hotel .card,
+  .panelHotel {
+    padding: 14px;
+  }
+  .hotel .pestanas {
+    gap: 5px 14px;
+  }
+  .hotel .pestanas button {
+    font-size: 13px;
+  }
+  .hotel .filtros > * {
+    flex: 1 1 140px;
+  }
+  .hotel .buscar {
+    max-width: none;
+    flex-basis: 100%;
+  }
+  .main:has(.hotel) .top {
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .main:has(.hotel) .top h1 {
+    font-size: 1.25rem;
+  }
+}
+@media (max-width: 460px) {
+  .panelHotel .campos {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hotel .celda,
+.panelHotel .celda {
+  overflow-wrap: anywhere;
+}
+.hotel td:first-child .celda {
+  white-space: normal;
+  overflow-wrap: normal;
+  min-width: 64px;
+}
+@media (max-width: 860px) {
+  .hotel :is(table, tbody, tr, td),
+  .panelHotel :is(table, tbody, tr, td) {
+    display: block;
+    width: 100%;
+  }
+  .hotel thead,
+  .panelHotel thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .hotel tr,
+  .panelHotel tr {
+    border-top: 1px solid var(--bd);
+    padding: 10px 0;
+  }
+  .hotel td,
+  .panelHotel td {
+    padding: 4px 0;
+    border: 0;
+  }
+  .hotel .celda,
+  .panelHotel .celda {
+    display: grid;
+    grid-template-columns: 37% 1fr;
+    gap: 0 8px;
+    white-space: normal;
+  }
+  .hotel .celda::before,
+  .panelHotel .celda::before {
+    content: attr(data-campo);
+    font-size: 13px;
+    color: var(--mu);
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .hotel .celda > *,
+  .panelHotel .celda > * {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .hotel .celda:has(.estado, .acciones) {
+    align-items: start;
+  }
+  .hotel .acciones .btn {
+    padding: 7px 9px;
+  }
+}
+.panelHotel .ficha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 14px;
+  margin: 0 0 20px;
+}
+.panelHotel .ficha dt {
+  color: var(--mu);
+  font-size: 12px;
+}
+.panelHotel .ficha dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.panelHotel .campos > * {
+  min-width: 0;
+}
+.panelHotel .campos fieldset {
+  margin: 0;
+}
+.hotel .filtros {
+  align-items: end;
+}
+.hotel .filtros label:not(.buscar) {
+  min-width: 120px;
+}
+.hotel .subnav {
+  display: flex;
+  gap: 10px 18px;
+  flex-wrap: wrap;
+  margin: 0 0 18px;
+  align-items: center;
+}
+.hotel .subnav button {
+  background: none;
+  border: none;
+  padding: 4px 0;
+  cursor: pointer;
+  color: var(--mu);
+  font-size: 14px;
+}
+.hotel .subnav button[aria-pressed="true"] {
+  color: var(--go);
+  border-bottom: 2px solid var(--go);
+}
+.hotel .botonera,
+.panelHotel .botonera {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.hotel .codigo {
+  font: inherit;
+  background: none;
+  color: var(--go);
+  padding: 0;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.hotel .acciones {
+  max-width: 230px;
+}
+.hotel .acciones .btn {
+  white-space: nowrap;
+}
+.hotel .acciones .btn:disabled {
+  cursor: default;
+}
+.hotel select {
+  max-width: 100%;
+}
+.panelHotel .acciones {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.panelHotel .campos .opcion {
+  align-self: end;
+}
+.panelHotel .campos .opcion input {
+  flex-shrink: 0;
+}
+.hotel .indicador {
+  margin: 12px 0;
+  color: var(--go);
+}
+.hotel .filtros .buscar {
+  min-width: min(220px, 100%);
+}
+@media (max-width: 760px) {
+  .hotel .filtros label {
+    flex-grow: 1;
+  }
+  .hotel .acciones {
+    max-width: none;
+  }
+  .hotel .subnav {
+    gap: 8px 14px;
+  }
+}
+.hotel .portalHotel .campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.hotel .portalHotel .campos input {
+  min-width: 0;
+  width: 100%;
+}
+.hotel .pestanas {
+  gap: 4px 16px;
+}
+.panelHotel summary {
+  color: var(--go);
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+.panelHotel .campos label input[type="checkbox"] {
+  width: 16px;
+}
+.panelHotel .ficha + div {
+  margin-bottom: 16px;
+}
