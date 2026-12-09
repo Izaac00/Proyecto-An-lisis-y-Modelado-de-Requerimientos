@@ -5,8 +5,6 @@ Integrantes:
 -
 John Isaac Alonso Gonzalez
 -
-Victor Chaves Garcia
--
 Yulian Andrey Marín Vasquez
 -
 Orlando Andres Moreland Solorzano
